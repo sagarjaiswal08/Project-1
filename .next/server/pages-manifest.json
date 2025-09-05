@@ -3,6 +3,6 @@
   "/_error": "pages/_error.js",
   "/_document": "pages/_document.js",
   "/api/schools": "pages/api/schools.js",
-  "/showSchools": "pages/showSchools.js",
-  "/": "pages/index.js"
+  "/": "pages/index.js",
+  "/showSchools": "pages/showSchools.js"
 }
